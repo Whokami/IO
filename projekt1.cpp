@@ -30,6 +30,7 @@ int main() {
         cout << "MENU" << endl;
         cout << "Podaj numer czynnosci, ktora chcesz wykonac" << endl;
         cout << "1. Silnia" << endl;
+        cout << "2. Czy liczba jest pierwsza" << endl;
         cout << "0. Wyjscie" << endl;
         cin >> wyjscie;
 
@@ -39,6 +40,16 @@ int main() {
             cout << "Podaj liczbe: ";
             cin >> x;
             cout << "Silnia = " << silnia(x) << endl;
+        }
+
+        if (wyjscie == 2)
+        {
+            int x;
+            cout << "Podaj liczbe: ";
+            cin >> x;
+
+            if (czyPierwsza(x)) cout << "TAK" << endl;
+            else cout << "NIE" << endl;
         }
 
     } while(wyjscie != 0);
